@@ -7,11 +7,11 @@ import scmImage from '../../../public/images/scm.png';
 const projects = [
   {
     number: '01',
-    title: 'Tipsource',
+    title: 'Tipserve',
     description:
       'Enables creators to receive gifts directly from followers and viewers without sharing personal details. Seamless MPESA payments with no hefty platform fees, plus pinnable payment links for instant tipping.',
     image: tipsourceImage,
-    liveUrl: 'https://tipsource.io/',
+    liveUrl: 'https://tipserve.io/',
   },
   {
     number: '02',
