@@ -17,25 +17,25 @@ const tabs: { id: TabId; label: string; icon: React.ReactNode }[] = [
 
 const experiences = [
   {
-    period: "Sep 2024 - Present",
+    period: "Sep 2024 - Sep 2026 ",
     title: "Software Engineer",
     location: "Vap Technologies",
     type: "Full time",
   },
   {
-    period: "Oct 2022 - Jun 2024",
+    period: "Oct 2022 - June 2024",
     title: "Full Stack Developer",
     location: "View Tech Limited (SasaPay)",
     type: "Contract",
   },
   {
-    period: "Feb 2021 - Oct 2022",
+    period: "Feb 2021 - Oct 2022 ",
     title: "Software Developer",
     location: "Vap Technologies",
     type: "Full time",
   },
   {
-    period: "Aug 2018 - Jan 2021",
+    period: "Aug 2021 - Jan 2021 ",
     title: "Software Developer",
     location: "Cal Kenya (Viusasa)",
     type: "Contract",
