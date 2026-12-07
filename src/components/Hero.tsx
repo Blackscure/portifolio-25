@@ -33,7 +33,7 @@ const Hero = () => {
             I'm a <TypewriterText text="Software Engineer" />
           </div>
           <p className="text-gray-300 mb-8 max-w-lg">
-          I’m a Senior Software Engineer who builds scalable, high-performance applications and reliable backend systems.
+          I’m a Software Engineer who builds scalable, high-performance applications and reliable backend systems.
 With experience across full-stack development, API design, databases, and modern web technologies, I focus on transforming complex business requirements into simple, maintainable, and production-ready solutions. I care deeply about software architecture, performance, security, code quality, and engineering practices that help teams move faster without sacrificing reliability.
 I don’t just write code — I design systems, solve complex problems, improve existing solutions, and help teams build software that can scale.
 
