@@ -3,8 +3,8 @@ import SkillBar from './SkillBar';
 
 const skills = {
   frameworks: [
-    { name: 'JavaScript - React', percentage: 100 },
-    { name: 'Node - Express', percentage: 100 },
+    { name: 'TypescriptScript - React', percentage: 100 },
+    { name: 'Flutter - Dart', percentage: 100 },
     { name: 'Java - Spring', percentage: 100 },
   ],
 
